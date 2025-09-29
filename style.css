@@ -1,0 +1,55 @@
+/* Estilos globales y reseteo */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    /* Fondo con degradado de rosa pastel a azul pastel */
+    background: linear-gradient(135deg, #FFD1DC, #B0E0E6);
+}
+
+/* Estilo para la tarjeta central */
+.card {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 400px;
+    width: 90%; /* Hace la tarjeta responsive */
+}
+
+/* Estilo para el contenedor de la imagen */
+.image-container {
+    margin-bottom: 1.5rem;
+}
+
+.image-container img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 20px;
+}
+
+/* Estilo para el área del mensaje */
+.message-box {
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Media Query para pantallas más pequeñas (ej. móviles) */
+@media (max-width: 600px) {
+    .card {
+        padding: 1.5rem;
+    }
+
+    .message-box {
+        font-size: 0.9em;
+    }
+}
